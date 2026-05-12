@@ -1,2 +1,2 @@
 # Portfolio
-Personal portfolio website showcasing my projects and systems
+check my personal portfolio website 
